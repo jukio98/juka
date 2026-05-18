@@ -44,12 +44,12 @@ enviar(usuario,geo);
     cc("erro ao obter localização");
 }
 
-com.info("OI")
+////com.info("OI")
 
 })
 
 
-const ur="https://apis-q4i9.onrender.com/cadastro";
+const ur="https://apis-q4i9.onrender.com/julio";
 
  enviar=((usu,loc)=>{
     
@@ -60,7 +60,6 @@ const ur="https://apis-q4i9.onrender.com/cadastro";
     },
     body: JSON.stringify({
         nome:usu,
-        senha:loc,
         data:new Date
     })
 }).then((resposta)=>{
