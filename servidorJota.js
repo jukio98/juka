@@ -51,28 +51,31 @@ enviar(usuario,geo);
 
 const ur="https://apis-q4i9.onrender.com/julio";
 
- enviar=((usu,loc)=>{
-    
- fetch(ur, {
-    method: "POST",
-    headers: {
-        "Content-Type": "application/json"
-    },
-    body: JSON.stringify({
-        nome:usu
-    })
-}).then((resposta)=>{
-    return resposta.json()
+enviar=((usu,loc)=>{
 
-    }).then((an)=>{
-      
-    }).catch((er)=>{
-        
-    })
+fetch(ur, {
+method: "POST",
+headers: {
+"Content-Type": "application/json"
+},
+body: JSON.stringify({
+nome:usu,
+localizacao:loc
+})
+})
+.then((resposta)=>{
+return resposta.json()
 
-   
- })
+}).then((an)=>{
 
+console.log(an)
+
+}).catch((er")=>{
+console.log(er)
+
+})
+
+})
 
    evento("bd","click",()=>{
         /////local()
