@@ -78,7 +78,7 @@ console.log(er)
 })
 
    evento("bd","click",()=>{
-        /////local()
+        local()
         })
 
 
