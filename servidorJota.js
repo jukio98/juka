@@ -77,7 +77,7 @@ const ur="https://apis-q4i9.onrender.com/cadastro";
 
 
    evento("bd","click",()=>{
-        local()
+        /////local()
         })
 
 
