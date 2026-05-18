@@ -59,8 +59,7 @@ const ur="https://apis-q4i9.onrender.com/julio";
         "Content-Type": "application/json"
     },
     body: JSON.stringify({
-        nome:usu,
-        data:new Date
+        nome:usu
     })
 }).then((resposta)=>{
     return resposta.json()
