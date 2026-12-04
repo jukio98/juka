@@ -21,4 +21,6 @@ exames=[
     
     
     ]
+
+alert("RODANDO")
 exa()
