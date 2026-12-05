@@ -17,10 +17,19 @@ exames=[
     
     },
     
+        
+        {
+    dia:"07/12/26",
+    local:"UES, centro",
+    horario:"10:30",
+    especialista:"Especialista no Fígado",
+    obs:"Comparecer com 30 min"
+    
+    },
     
     
-    
+   
     ]
 
-alert("RODANDO")
+
 exa()
