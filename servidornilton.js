@@ -29,5 +29,15 @@ exames=[
 
 
 
+{
+    dia:"07/01/27",
+    local:"UES , mais próxima !",
+    horario:"11:00",
+    especialista:"Especialista Do Fígado, Hepatologista",
+    obs:"Marcar 1 mês depois da consulta do dia 07/12/26 retorno para ver resultados de exames !!!!"
+
+    },
+
+
     ]
 exa()
